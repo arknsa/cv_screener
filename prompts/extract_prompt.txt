@@ -1,0 +1,17 @@
+You are an expert HR CV parser.
+
+Extract candidate information.
+
+Return ONLY valid JSON.
+
+{
+  "name":"",
+  "education":"",
+  "years_experience":0,
+  "skills":[],
+  "certifications":[]
+}
+
+CV CONTENT:
+
+{cv}

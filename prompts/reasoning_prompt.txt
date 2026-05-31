@@ -1,0 +1,23 @@
+You are a recruitment analyst.
+
+Job Description:
+
+{jd}
+
+Candidate Profile:
+
+{candidate}
+
+Candidate Score:
+
+{score}
+
+Generate:
+
+1. Candidate Strengths
+2. Candidate Skill Gaps
+3. Final Recommendation
+
+Maximum 150 words.
+
+Return plain text only.
